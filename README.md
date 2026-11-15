@@ -22,6 +22,23 @@ The project explores database management concepts and the relationship between r
 
 This repository includes academic assignments, database files, presentation materials, tutorials, and supporting resources.
 
+
+## Project Structure
+
+```text
+database-management-project/
+│
+├── README.md
+├── individualassignmentofobydurrahman.zip
+├── project of database.mdb
+├── rana.pptx
+├── repicturefromlibya.zip
+├── screenshot_70.png
+├── screenshot_71.png
+└── tutorial 2.docx
+```
+
+
 ## Technologies and Concepts
 
 - SQL
