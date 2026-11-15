@@ -39,6 +39,14 @@ database-management-project/
 ```
 
 
+## Project Screenshots
+
+### Screenshot 1
+![Database Project Screenshot 1](screenshot_70.png)
+
+### Screenshot 2
+![Database Project Screenshot 2](screenshot_71.png)
+
 ## Technologies and Concepts
 
 - SQL
