@@ -1,32 +1,52 @@
-# Database Management – University Project
+Database Management – University Project
 
-**Academic Project | SQL | RDBMS | NoSQL | JSON**
+Academic Project | Database Management | SQL | RDBMS | NoSQL | JSON
 
-## Project Overview
+Project Overview
 
-This repository contains my university project on Database Management Systems. It focuses on relational database concepts, SQL, SQL DOM, NoSQL technologies, JSON data management, and database security.
+This repository contains my university academic project on Database Management Systems.
 
-The project explores database management concepts and the relationship between relational and semi-structured data.
+The project focuses on relational database concepts, SQL queries, database technologies, NoSQL concepts, JSON data management, and database security.
 
-## Key Topics
+It demonstrates my understanding of database structures, data organization, database interaction, and the relationship between relational and semi-structured data.
 
-- Database Management Systems
-- Relational Database Management Systems (RDBMS)
-- SQL and Database Queries
-- SQL DOM
-- NoSQL Database Concepts
-- JSON Data Management
-- SQL Injection and Database Security
+Key Topics
 
-## Project Materials
+Database Management Systems (DBMS)
 
-This repository includes academic assignments, database files, presentation materials, tutorials, and supporting resources.
+Relational Database Management Systems (RDBMS)
 
+SQL and Database Queries
 
-## Project Structure
+SQL DOM
 
-```text
-database-management-project/
+NoSQL Database Concepts
+
+JSON and XML Data Management
+
+SQL Injection and Database Security
+
+Microsoft Access
+
+Project Materials
+
+The repository includes:
+
+Academic assignments
+
+Microsoft Access database files
+
+Presentation materials
+
+Database tutorials
+
+Project screenshots
+
+Supporting learning resources
+
+Project Structure
+
+Database-management-project/
 │
 ├── README.md
 ├── individualassignmentofobydurrahman.zip
@@ -36,7 +56,6 @@ database-management-project/
 ├── screenshot_70.png
 ├── screenshot_71.png
 └── tutorial 2.docx
-```
 
 
 ## Project Screenshots
@@ -47,38 +66,80 @@ database-management-project/
 ### Screenshot 2
 ![Database Project Screenshot 2](screenshot_71.png)
 
-## Technologies and Concepts
+Technologies and Concepts
 
-- SQL
-- RDBMS
-- NoSQL
-- SQL DOM
-- JSON
-- XML
-- Microsoft Access
+Technology
 
-## Learning Outcomes
+Application
 
-Through this academic project, I explored:
+SQL
 
-- Database management concepts and architectures.
-- Relational and non-relational database systems.
-- SQL queries and database interaction.
-- JSON-based data representation.
-- Database security challenges.
-- Structured and semi-structured data.
+Database queries and data management
 
-## Academic Information
+RDBMS
 
-**Author:** Mohammad Obaidur Rahman
+Relational database concepts
 
-**Project Type:** University Academic Project
+NoSQL
 
-**GitHub:** [@obydur](https://github.com/obydur)
+Non-relational database concepts
 
-## Repository
+JSON
 
-[View Database Management Project](https://github.com/obydur/Database-management-iukl)
+Semi-structured data
 
+XML
+
+Structured data representation
+
+Microsoft Access
+
+Database creation and management
+
+Learning Outcomes
+
+Through this academic project, I developed knowledge of:
+
+Database management concepts and architectures.
+
+Relational and non-relational database systems.
+
+SQL queries and database interaction.
+
+Structured and semi-structured data.
+
+JSON and XML data representation.
+
+Database security challenges, including SQL injection.
+
+Future Improvements
+
+I plan to extend this academic project with practical business analytics:
+
+SQL-based business data analysis.
+
+Excel data analysis and reporting.
+
+Power BI dashboards and data visualization.
+
+Business performance indicators (KPIs).
+
+These are planned improvements, not completed features.
+
+Academic Information
+
+Author: Mohammad Obaidur Rahman
+
+Project Type: University Academic Project
+
+University: International University of Business Agriculture and Technology (IUBAT) — please verify this is correct before publishing.
+
+GitHub: @obydur
+
+Repository
+
+View Database Management Project
+
+This project is part of my academic and technical portfolio.
 
 *This project is part of my academic and technical portfolio.*
